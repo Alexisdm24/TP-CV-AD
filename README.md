@@ -9,8 +9,9 @@ d'après le sujet [fabrice1618/cv_html_statique](https://github.com/fabrice1618/
 ## Concept
 
 Style des **Dragon Quest classiques** (épisodes I à V et remakes 2D-HD),
-hommage non officiel (© Square Enix). Graphismes, monstre et textes sont
-**originaux** : aucun sprite, logo ni musique du jeu n'est utilisé.
+hommage non officiel (© Square Enix). Tout est dessiné en code, sans fichier
+du jeu (ni sprite, ni logo, ni musique). Le Bogue est **très inspiré** de la
+mascotte de la série ; les autres monstres sont des créations.
 
 - **Écran de combat** vu à la première personne : un décor en pixel art
   (ciel en bandes tramées, montagnes enneigées, château royal, prairie et
@@ -49,7 +50,7 @@ hommage non officiel (© Square Enix). Graphismes, monstre et textes sont
   d'écran, passage de niveau tous les 10 points d'expérience (PV et PM
   restaurés). Navigation au clavier (flèches, Entrée, Échap pour revenir).
 - **Bestiaire** : après chaque victoire, le monstre suivant apparaît, de plus
-  en plus coriace (puis on recommence au début). Tous sont originaux, dessinés
+  en plus coriace (puis on recommence au début). Tous sont dessinés
   pixel par pixel et animés sur 2 images, sur le thème des menaces
   informatiques :
 
@@ -74,7 +75,7 @@ hommage non officiel (© Square Enix). Graphismes, monstre et textes sont
   d'impact et petite fanfare de victoire, générés avec la Web Audio API.
 - Sans JavaScript, le CV complet reste affiché et les commandes deviennent
   des liens vers chaque section.
-- **Impression** (bouton « Imprimer le CV » ou Ctrl+P) : une feuille de style
+- **Impression** (« Imprimer / PDF » dans le bandeau, « Imprimer le CV » dans le CV complet, ou Ctrl+P) : une feuille de style
   dédiée produit un **CV standard sur une page A4**, sans le style Dragon
   Quest : police classique, noir sur blanc, en-tête avec nom, poste visé et
   contact, puis deux colonnes (expériences et projets à gauche ; formations,
@@ -170,7 +171,7 @@ hommage non officiel (© Square Enix). Graphismes, monstre et textes sont
   Dragon Quest IX), puis refonte finale dans le style des **Dragon Quest
   classiques** : écran de combat en pixel art, fenêtres noires à bordure
   blanche, menu de commandes au clavier, messages lettre par lettre, combat
-  bonus avec sorts et bestiaire de 5 monstres originaux.
+  bonus avec sorts et bestiaire de 5 monstres.
 - Feuille de style d'impression : CV standard sur une page A4, avec QR codes.
 - Contenu plus concret : compétences classées par thème, section Projets,
   trois postes regroupés en une seule progression, BTS en cours ajouté.
