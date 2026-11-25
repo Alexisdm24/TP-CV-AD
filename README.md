@@ -128,6 +128,10 @@ hommage non officiel (© Square Enix). Graphismes, monstre et textes sont
   (une par section) et des `<h3>` pour chaque expérience, projet et formation, sans
   saut de niveau. Vérifié automatiquement : aucun identifiant en double,
   aucune référence ARIA cassée.
+- **Outiref (25/11/2026)** : structure Hn validée (1 `<h1>`, 7 `<h2>`, 7
+  `<h3>`). Titre : **3 puis 5 étoiles sur 5** après allongement (66 caractères,
+  11 mots). Meta description : 3 étoiles (108 caractères), allongée ensuite à
+  228 caractères (conseil : 200 à 300).
 - **PageSpeed (bureau)** : premier test le 23/11/2026, Performance **100** ·
   Accessibilité **98** · Bonnes pratiques **100** · SEO **100**. Après
   correction du repère principal (25/11/2026) : **100 / 100 / 100 / 100**.
