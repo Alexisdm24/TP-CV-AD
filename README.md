@@ -124,7 +124,10 @@ mascotte de la série ; les autres monstres sont des créations.
   d'onglet en `data:` contenait des espaces non encodés). Corrigée (espaces
   encodés en `%20`). Un avertissement
   (`aria-hidden` inutile sur un élément `hidden`) corrigé ensuite. Version
-  finale (25/11/2026) : **0 erreur, 0 avertissement**.
+  finale (25/11/2026) : **0 erreur, 0 avertissement**. Nouveau test impossible
+  le 24/12/2026 : validateur mis hors ligne par le W3C après un incident de
+  sécurité. Depuis le dernier test, seuls des textes et un numéro de version
+  ont changé dans `index.html`, aucune balise.
 - **Structure des titres (Outiref)** : 1 seul `<h1>` (le nom), puis 7 `<h2>`
   (une par section) et des `<h3>` pour chaque expérience, projet et formation, sans
   saut de niveau. Vérifié automatiquement : aucun identifiant en double,
@@ -132,13 +135,16 @@ mascotte de la série ; les autres monstres sont des créations.
 - **Outiref (25/11/2026)** : structure Hn validée (1 `<h1>`, 7 `<h2>`, 7
   `<h3>`). Titre : **3 puis 5 étoiles sur 5** après allongement (66 caractères,
   11 mots). Meta description : 3 étoiles (108 caractères), allongée ensuite à
-  228 caractères (conseil : 200 à 300).
+  228 caractères (conseil : 200 à 300). Nouveau test le 24/12/2026 : **bonne
+  taille** (228 caractères, 35 mots).
 - **PageSpeed (bureau)** : premier test le 23/11/2026, Performance **100** ·
   Accessibilité **98** · Bonnes pratiques **100** · SEO **100**. Après
   correction du repère principal (25/11/2026) : **100 / 100 / 100 / 100**.
 - **PageSpeed (mobile, 25/11/2026)** : Performance **99** · Accessibilité
   **100** · Bonnes pratiques **100** · SEO **100** (FCP 0,8 s · LCP 0,8 s ·
   TBT 0 ms · CLS 0 · Speed Index 3,6 s).
+- **PageSpeed, version finale (24/12/2026)** : **100 / 100 / 100 / 100** sur
+  mobile et sur ordinateur.
 - **Vérifications complémentaires** (outils de développement du navigateur) :
   aucun texte sous 16 px, aucun contraste insuffisant, aucune zone cliquable
   sous 24 px, aucun défilement horizontal à 320, 375, 480, 600, 760, 900 et
