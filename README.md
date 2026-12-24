@@ -97,7 +97,7 @@ mascotte de la série ; les autres monstres sont des créations.
 ## Choix techniques
 
 - **HTML sémantique** : un seul `<h1>`, un `<h2>` par section, un `<h3>` par
-  expérience ou formation. Balises `header`, `nav`, `main`, `section`,
+  expérience, projet ou formation. Balises `header`, `nav`, `main`, `section`,
   `article`, `footer`.
 - **Confidentialité** : aucun téléphone, adresse ou e-mail. Seul contact :
   le lien GitHub.

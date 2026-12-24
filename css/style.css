@@ -669,6 +669,14 @@ dialog[open] .panel {
   margin: 0.2rem 0;
 }
 
+/* Liens du CV et du pied de page : zone cliquable d'au moins 24 px de haut */
+.cv a,
+.panel a,
+.site-footer a {
+  display: inline-block;
+  min-height: 24px;
+}
+
 /* ===== Dès 480 px : menu de commandes sur deux colonnes ===== */
 @media (min-width: 480px) {
   .commands {
